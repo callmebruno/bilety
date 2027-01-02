@@ -53820,6 +53820,10 @@
       {
         "price": null,
         "checked_at": "2027-01-02 11:25"
+      },
+      {
+        "price": null,
+        "checked_at": "2027-01-02 18:00"
       }
     ]
   },
@@ -60616,6 +60620,10 @@
       {
         "price": null,
         "checked_at": "2027-01-02 11:25"
+      },
+      {
+        "price": null,
+        "checked_at": "2027-01-02 18:00"
       }
     ]
   },
@@ -61748,6 +61756,10 @@
       {
         "price": null,
         "checked_at": "2027-01-02 11:25"
+      },
+      {
+        "price": null,
+        "checked_at": "2027-01-02 18:00"
       }
     ]
   }
